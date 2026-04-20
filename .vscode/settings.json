@@ -2,5 +2,15 @@
   "python.testing.pytestArgs": ["."],
   "python.testing.unittestEnabled": false,
   "python.testing.pytestEnabled": true,
-  "cSpell.words": ["dotenv", "psycopg", "pytest", "pythonpath", "sqlalchemy"]
+  "cSpell.words": [
+    "autouse",
+    "conftest",
+    "dotenv",
+    "psycopg",
+    "pybabel",
+    "pytest",
+    "pythonpath",
+    "sqlalchemy",
+    "werkzeug"
+  ]
 }

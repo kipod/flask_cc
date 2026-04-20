@@ -27,10 +27,9 @@ uv run ruff format .
 # Type check
 uv run pyright app/
 
-# i18n — extract strings, update catalogs, compile
-uv run pybabel extract -F babel.cfg -o messages.pot .
-uv run pybabel update -i messages.pot -d app/translations
-uv run pybabel compile -d app/translations
+# i18n — use scripts in scripts/
+scripts/i18n_sync.sh              # extract + update + compile
+scripts/i18n_add_locale.sh <loc>  # init new locale
 ```
 
 ## Architecture
@@ -47,7 +46,9 @@ uv run pybabel compile -d app/translations
 
 **Tests**: `conftest.py` uses `session`-scoped app fixture with SQLite in-memory, CSRF disabled. `reset_db` fixture (autouse) recreates schema per test. Key fixtures: `client`, `existing_user`.
 
-**Type checking**: pyright strict on `app/`; tests excluded. `reportUntypedFunctionDecorator` off (Flask/SQLAlchemy decorator compatibility).
+**Type checking**: pyright strict on `app/`; tests excluded. `reportUntypedFunctionDecorator` off for Flask/SQLAlchemy decorator compatibility.
+
+**i18n scripts**: `scripts/` contains helpers for the full pybabel workflow. After adding a locale with `i18n_add_locale.sh`, register it in `SUPPORTED_LOCALES` in `app/__init__.py`.
 
 ## Environment
 
