@@ -1,0 +1,119 @@
+# Translations template for PROJECT.
+# Copyright (C) 2026 ORGANIZATION
+# This file is distributed under the same license as the PROJECT project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-04-09 21:25+0300\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: app/__init__.py:13
+msgid "Please log in to access this page."
+msgstr ""
+
+#: app/auth/forms.py:9
+msgid "Username"
+msgstr ""
+
+#: app/auth/forms.py:10 app/auth/forms.py:14 app/auth/forms.py:18
+#: app/auth/forms.py:22 app/auth/forms.py:38 app/auth/forms.py:42
+msgid "This field is required."
+msgstr ""
+
+#: app/auth/forms.py:11
+msgid "Must be between 3 and 100 characters."
+msgstr ""
+
+#: app/auth/forms.py:13 app/auth/forms.py:37
+msgid "Email"
+msgstr ""
+
+#: app/auth/forms.py:15 app/auth/forms.py:39
+msgid "Invalid email address."
+msgstr ""
+
+#: app/auth/forms.py:17 app/auth/forms.py:41
+msgid "Password"
+msgstr ""
+
+#: app/auth/forms.py:19
+msgid "Password must be at least 8 characters."
+msgstr ""
+
+#: app/auth/forms.py:21
+msgid "Confirm Password"
+msgstr ""
+
+#: app/auth/forms.py:23
+msgid "Passwords must match."
+msgstr ""
+
+#: app/auth/forms.py:25 app/templates/auth/login.html:21
+#: app/templates/base.html:26
+msgid "Register"
+msgstr ""
+
+#: app/auth/forms.py:29
+msgid "This email is already registered."
+msgstr ""
+
+#: app/auth/forms.py:33
+msgid "This username is already taken."
+msgstr ""
+
+#: app/auth/forms.py:44 app/templates/auth/register.html:31
+#: app/templates/base.html:25
+msgid "Log In"
+msgstr ""
+
+#: app/auth/routes.py:18
+msgid "Registration successful! Please log in."
+msgstr ""
+
+#: app/auth/routes.py:31
+msgid "Invalid email or password."
+msgstr ""
+
+#: app/templates/base.html:23
+msgid "Logout"
+msgstr ""
+
+#: app/templates/auth/login.html:2 app/templates/auth/login.html:6
+msgid "Login"
+msgstr ""
+
+#: app/templates/auth/login.html:21
+msgid "Don't have an account?"
+msgstr ""
+
+#: app/templates/auth/register.html:2 app/templates/auth/register.html:6
+msgid "Registration"
+msgstr ""
+
+#: app/templates/auth/register.html:31
+msgid "Already have an account?"
+msgstr ""
+
+#: app/templates/main/dashboard.html:2
+msgid "Dashboard"
+msgstr ""
+
+#: app/templates/main/dashboard.html:6
+#, python-format
+msgid "Welcome, %(username)s!"
+msgstr ""
+
+#: app/templates/main/dashboard.html:9
+msgid "You have successfully logged into the protected page."
+msgstr ""
+

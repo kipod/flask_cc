@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}{{ _("Dashboard") }}{% endblock %}
+{% block content %}
+<div class="card">
+    <div class="card-body">
+        <h3>{{ _("Welcome, %(username)s!", username=current_user.username) }}</h3>
+        <p class="text-muted">{{ current_user.email }}</p>
+        <hr>
+        <p>{{ _("You have successfully logged into the protected page.") }}</p>
+    </div>
+</div>
+{% endblock %}

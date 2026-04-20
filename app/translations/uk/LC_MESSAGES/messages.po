@@ -1,0 +1,112 @@
+# Ukrainian translations for Flask App.
+msgid ""
+msgstr ""
+"Project-Id-Version: 1.0\n"
+"POT-Creation-Date: 2026-04-09 21:25+0300\n"
+"PO-Revision-Date: 2026-04-09 21:25+0300\n"
+"Language: uk\n"
+"Language-Team: uk\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: app/__init__.py:13
+msgid "Please log in to access this page."
+msgstr "Будь ласка, увійдіть для доступу."
+
+#: app/auth/forms.py:9
+msgid "Username"
+msgstr "Ім'я користувача"
+
+#: app/auth/forms.py:10 app/auth/forms.py:14 app/auth/forms.py:18
+#: app/auth/forms.py:22 app/auth/forms.py:38 app/auth/forms.py:42
+msgid "This field is required."
+msgstr "Це поле обов'язкове."
+
+#: app/auth/forms.py:11
+msgid "Must be between 3 and 100 characters."
+msgstr "Має бути від 3 до 100 символів."
+
+#: app/auth/forms.py:13 app/auth/forms.py:37
+msgid "Email"
+msgstr "Email"
+
+#: app/auth/forms.py:15 app/auth/forms.py:39
+msgid "Invalid email address."
+msgstr "Невірна адреса email."
+
+#: app/auth/forms.py:17 app/auth/forms.py:41
+msgid "Password"
+msgstr "Пароль"
+
+#: app/auth/forms.py:19
+msgid "Password must be at least 8 characters."
+msgstr "Пароль має бути не менше 8 символів."
+
+#: app/auth/forms.py:21
+msgid "Confirm Password"
+msgstr "Підтвердіть пароль"
+
+#: app/auth/forms.py:23
+msgid "Passwords must match."
+msgstr "Паролі повинні збігатися."
+
+#: app/auth/forms.py:25 app/templates/auth/login.html:21
+#: app/templates/base.html:26
+msgid "Register"
+msgstr "Зареєструватись"
+
+#: app/auth/forms.py:29
+msgid "This email is already registered."
+msgstr "Цей email вже зареєстрований."
+
+#: app/auth/forms.py:33
+msgid "This username is already taken."
+msgstr "Це ім'я вже зайняте."
+
+#: app/auth/forms.py:44 app/templates/auth/register.html:31
+#: app/templates/base.html:25
+msgid "Log In"
+msgstr "Увійти"
+
+#: app/auth/routes.py:18
+msgid "Registration successful! Please log in."
+msgstr "Реєстрація успішна! Тепер увійдіть."
+
+#: app/auth/routes.py:31
+msgid "Invalid email or password."
+msgstr "Невірний email або пароль."
+
+#: app/templates/base.html:23
+msgid "Logout"
+msgstr "Вийти"
+
+#: app/templates/auth/login.html:2 app/templates/auth/login.html:6
+msgid "Login"
+msgstr "Вхід"
+
+#: app/templates/auth/login.html:21
+msgid "Don't have an account?"
+msgstr "Немає акаунту?"
+
+#: app/templates/auth/register.html:2 app/templates/auth/register.html:6
+msgid "Registration"
+msgstr "Реєстрація"
+
+#: app/templates/auth/register.html:31
+msgid "Already have an account?"
+msgstr "Вже є акаунт?"
+
+#: app/templates/main/dashboard.html:2
+msgid "Dashboard"
+msgstr "Дашборд"
+
+#: app/templates/main/dashboard.html:6
+#, python-format
+msgid "Welcome, %(username)s!"
+msgstr "Ласкаво просимо, %(username)s!"
+
+#: app/templates/main/dashboard.html:9
+msgid "You have successfully logged into the protected page."
+msgstr "Ви успішно увійшли до захищеної сторінки."
